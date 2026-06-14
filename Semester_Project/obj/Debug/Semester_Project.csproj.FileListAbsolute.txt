@@ -1,0 +1,30 @@
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.csprojAssemblyReference.cache
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Properties.Resources.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.csproj.GenerateResource.cache
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.csproj.CoreCompileInputs.cache
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.HELP.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.SUGGESTION.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.TESTS.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.MACHINES.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Form1.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.ADMIN.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.HOME.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.PATIENT_DATA.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.EXPENDITURES.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.PATIENT_TEST.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Guna.UI2.dll
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.csproj.CopyComplete
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.SignUp.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Employee.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.PATIENT_TEST_ADD.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.ANALYSIS.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Semester_Project.Presentation_Layer.ADMIN_PATIENT.resources
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Laboratory Management System.exe.config
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Laboratory Management System.exe.manifest
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Laboratory Management System.application
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Laboratory Management System.exe
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\bin\Debug\Laboratory Management System.pdb
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Laboratory Management System.exe.manifest
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Laboratory Management System.application
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Laboratory Management System.exe
+D:\NATIONAL TEXTILE UNIVERSITY\SEMESTER No. 02\OOP\Semester Project\Semester_Project\obj\Debug\Laboratory Management System.pdb
